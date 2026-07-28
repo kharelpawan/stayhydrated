@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<link rel="stylesheet" href="popup.css">
+
+</head>
+
+<body>
+
+<h2>💧 Water Reminder</h2>
+
+<label>
+
+Reminder Every
+
+</label>
+
+<input
+id="frequency"
+type="number"
+min="5"
+max="180">
+
+<span>minutes</span>
+
+<label>
+
+Start Time
+
+</label>
+
+<input
+id="startTime"
+type="time">
+
+<label>
+
+End Time
+
+</label>
+
+<input
+id="endTime"
+type="time">
+
+<label class="switch">
+
+<input
+id="enabled"
+type="checkbox">
+
+Enable Reminder
+
+</label>
+
+<button id="save">
+
+Save Settings
+
+</button>
+
+<div id="status"></div>
+
+<script src="popup.js"></script>
+
+</body>
+
+</html>
